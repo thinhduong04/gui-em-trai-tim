@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gửi Em Một Bầu Trời Trái Tim 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fxCanvas"></canvas>
+
+  <!-- Floating background particles -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- Main Card -->
+  <main class="container" id="mainContainer">
+    <div class="intro-badge">✨ Dành riêng cho em ✨</div>
+    <h1 class="title" id="mainTitle">Chạm vào trái tim này đi...</h1>
+    <p class="subtitle" id="subTitle">Có một điều bất ngờ nhỏ đang chờ em ở bên trong đó 💖</p>
+
+    <!-- Big Interactive Heart Button -->
+    <div class="heart-trigger-wrapper" id="triggerWrapper">
+      <button class="heart-btn" id="heartBtn" aria-label="Nhấn để mở bất ngờ">
+        <span class="pulse-ring"></span>
+        <span class="pulse-ring delay"></span>
+        <svg class="heart-icon" viewBox="0 0 32 29.6" fill="currentColor">
+          <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+          c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+        </svg>
+      </button>
+      <span class="tap-hint">Nhấn vào đây 👇</span>
+    </div>
+
+    <!-- Photo & Love Reveal Card (Hidden initially) -->
+    <section class="reveal-card" id="revealCard" aria-hidden="true">
+      <div class="photo-frame" id="photoFrame">
+        <img src="assets/crush.jpg" alt="Ảnh của em" id="crushPhoto" />
+        <div class="photo-shine"></div>
+      </div>
+
+      <h2 class="reveal-heading" id="revealHeading">Xinh xỉu luôn á trời 😍</h2>
+      <p class="reveal-message" id="revealMessage">
+        Chúc em một ngày thật vui vẻ và luôn rạng rỡ nhé 💕
+      </p>
+    </section>
+  </main>
+
+  <footer class="hint-footer">
+    💡 Mẹo: Chạm bất kỳ đâu trên màn hình để bắn thêm tim!
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
